@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane fx:id="root2" prefHeight="609.0" prefWidth="1200.0" style="-fx-background-color: black; -fx-border-color: skyblue; -fx-border-width: 4px;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.dep13.fx.controller.OpeningSceneController">
+   <children>
+      <ImageView fitHeight="331.0" fitWidth="632.0" layoutX="417.0" layoutY="100.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../img/logo.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="lblOpenFiles" layoutX="539.0" layoutY="364.0" onMouseClicked="#lblOpenFilesOnMouseClicked" text="Open in files..." textFill="#1d29d7" />
+   </children>
+</AnchorPane>

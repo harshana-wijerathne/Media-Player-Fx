@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.media.MediaView?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="root" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" onMouseDragged="#rootOnMouseDragged" onMouseMoved="#rootOnMouseMoved" onMousePressed="#rootOnMousePressed" prefHeight="700.0" prefWidth="1200.0" style="-fx-background-color: transparent;" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.dep13.fx.controller.MainSceneController">
+   <children>
+      <MediaView fx:id="mdPreview" fitHeight="700.0" fitWidth="1200.0" focusTraversable="true" nodeOrientation="INHERIT" onDragDropped="#rootOnDragDropped" onKeyPressed="#mdPreviewOnKeyPressed" onMouseMoved="#mdPreviewOnMouseMoved" />
+      <AnchorPane fx:id="rootController" layoutY="634.0" prefHeight="67.0" prefWidth="1200.0" style="-fx-background-color: black; -fx-border-color: skyblue;" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+         <children>
+            <HBox fx:id="hbxControllers" alignment="CENTER" layoutX="14.0" layoutY="34.0" prefHeight="30.0" prefWidth="235.0" spacing="10.0" AnchorPane.bottomAnchor="3.0" AnchorPane.leftAnchor="14.0">
+               <children>
+                  <ImageView fx:id="btnPlay" fitHeight="30.0" fitWidth="30.0" focusTraversable="true" onMouseClicked="#btnPlayOnMouseClicked" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../img/play.png" />
+                     </image>
+                  </ImageView>
+                  <ImageView fx:id="btnStop" fitHeight="30.0" fitWidth="30.0" focusTraversable="true" onMouseClicked="#btnStopOnMouseClicked" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../img/stop.png" />
+                     </image>
+                  </ImageView>
+                  <HBox fx:id="hbxSound" alignment="CENTER" onMouseEntered="#hbxSoundOnMouseEntered" onMouseExited="#hbxSoundOnMouseExited" prefHeight="100.0" prefWidth="200.0">
+                     <children>
+                        <ImageView fx:id="btnVolum" fitHeight="30.0" fitWidth="30.0" focusTraversable="true" onMouseClicked="#btnVolumOnMouseClicked" pickOnBounds="true" preserveRatio="true">
+                           <image>
+                              <Image url="@../img/sound.png" />
+                           </image>
+                        </ImageView>
+                        <Slider fx:id="sldrVolume" blockIncrement="0.1" max="1.0" prefHeight="16.0" prefWidth="113.0" value="0.5" />
+                     </children>
+                  </HBox>
+               </children>
+            </HBox>
+            <Label fx:id="lblCurrentTime" layoutX="3.0" layoutY="3.0" prefHeight="18.0" prefWidth="86.0" style="-fx-background-color: transparent;" text="00:00:00" textFill="#f2ecec" AnchorPane.leftAnchor="3.0" />
+            <Label fx:id="lblTotalTime" layoutX="1131.0" layoutY="5.0" prefHeight="18.0" prefWidth="62.0" style="-fx-background-color: transparent;" text="00:00:00" textFill="#f2ecec" AnchorPane.rightAnchor="7.0" AnchorPane.topAnchor="5.0" />
+            <ImageView fx:id="btnSetting" fitHeight="30.0" fitWidth="30.0" focusTraversable="true" layoutX="1141.0" layoutY="30.0" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="29.0">
+               <image>
+                  <Image url="@../img/settings.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <Slider fx:id="sldrPlay" layoutX="67.0" layoutY="639.0" prefHeight="16.0" prefWidth="1064.0" value="20.0" AnchorPane.bottomAnchor="45.0" AnchorPane.leftAnchor="67.0" AnchorPane.rightAnchor="69.0" />
+      <AnchorPane fx:id="rootTitle" layoutY="9.0" prefHeight="24.0" prefWidth="1200.0" style="-fx-background-color: black; -fx-border-color: skyblue;" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <ImageView fx:id="btnClose" fitHeight="30.0" fitWidth="19.0" focusTraversable="true" layoutX="1177.0" layoutY="2.0" onMouseClicked="#btnCloseOnMouseClicked" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="4.0" AnchorPane.topAnchor="2.0">
+               <image>
+                  <Image url="@../img/close.png" />
+               </image>
+            </ImageView>
+            <Label alignment="TOP_CENTER" layoutX="57.0" layoutY="3.0" prefHeight="18.0" prefWidth="1055.0" />
+            <ImageView fx:id="btnMaximize" fitHeight="20.0" fitWidth="20.0" focusTraversable="true" layoutX="1144.0" layoutY="2.0" onMouseClicked="#btnMaximizeOnMouseClicked" pickOnBounds="true" preserveRatio="true" AnchorPane.rightAnchor="36.0" AnchorPane.topAnchor="2.0">
+               <image>
+                  <Image url="@../img/maximize.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <Label fx:id="lblVolume" layoutX="1115.0" layoutY="61.0" text=" ">
+         <font>
+            <Font size="21.0" />
+         </font>
+      </Label>
+      <AnchorPane fx:id="containerLogo" layoutY="24.0" prefHeight="609.0" prefWidth="1200.0" style="-fx-background-color: black; -fx-border-color: skyblue;">
+         <children>
+            <ImageView fitHeight="433.0" fitWidth="456.0" layoutX="374.0" layoutY="53.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../img/logo.png" />
+               </image>
+            </ImageView>
+            <Label fx:id="lblOpenFiles" alignment="CENTER" layoutX="530.0" layoutY="372.0" onMouseClicked="#lblOpenFilesOnMouseClicked" onMouseEntered="#lblOpenFilesOnMouseEntered" onMouseExited="#lblOpenFilesOnMouseExited" prefHeight="37.0" prefWidth="120.0" text="open files.." textFill="#2f0ad3">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </Label>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
